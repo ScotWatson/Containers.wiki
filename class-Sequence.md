@@ -3,15 +3,10 @@ This class allows the creation and manipulation of sequences of objects.
 
 # constructor
 ## Arguments
-- Does not support empty argument list
-- Does not support single argument list
-- ElementClass (required): the class of each element of the sequence
+- Support empty argument list
 
 # get length
 Returns the current length of this sequence.
-
-# get ElementClass
-Returns the element class of this sequence.
 
 # get [Symbol.iterator]
 Returns an iterator for this sequence.
@@ -23,7 +18,7 @@ Takes an integer value and returns the item at that index, allowing for positive
 - Supports single argument list: same as "index"
 - index (required): (Integer) the index of the element to be returned
 ## Return Value
-(this.ElementClass) an element
+an element
 
 # function slice
 Creates a subsequence.
@@ -59,7 +54,7 @@ Extends this sequence to the given length by appending the given element.
 - Does not support empty argument list
 - Does not support single argument list
 - targetLength (required): (Number) desired final length of the sequence
-- padElement (required): (this.ElementClass) element to be appended to reach the desired length
+- padElement (required): element to be appended to reach the desired length
 ## Return Value
 undefined
 
@@ -73,7 +68,7 @@ Create subsequences by splitting on the given element.
 (Array) an array of Sequences
 
 # function startsWith
-Determines whether this sequence ends with a given sequence.
+Determines whether this sequence starts with a given sequence.
 ## Arguments
 - Does not support empty argument list
 - Supports single argument list: same as "findSequence"
@@ -125,14 +120,14 @@ Remove one element from end of sequence.
 ## Arguments
 - Supports empty argument list
 ## Return Value
-(this.ElementClass) an element
+the element that was removed
 
 # function push
 Add one element to end of sequence.
 ## Arguments
 - Does not support empty argument list
 - Supports single argument list: same as "element"
-- element (required): (this.ElementClass) the element to be appended
+- element (required): the element to be appended
 ## Return Value
 undefined
 
@@ -148,7 +143,7 @@ Remove one element from start of sequence.
 ## Arguments
 - Supports empty argument list
 ## Return Value
-(this.ElementClass) an element
+the element that was removed
 
 # function splice
 Adds and removes elements to the sequence.
@@ -183,7 +178,7 @@ Extends this sequence to the given length by prepending the given element.
 - Does not support empty argument list
 - Does not support single argument list
 - targetLength (required): (Number) desired final length of the sequence
-- padElement (required): (this.ElementClass) element to be prepended to reach the desired length
+- padElement (required): element to be prepended to reach the desired length
 ## Return Value
 undefined
 
@@ -215,7 +210,7 @@ Shortens the string to the given length, if possible, by removing the given elem
 ## Arguments
 - Does not support empty argument list
 - Supports single argument list: same as "trimElement"
-- trimElement (required): (this.ElementClass) the element to be trimmed
+- trimElement (required): the element to be trimmed
 ## Return Value
 undefined
 
@@ -224,7 +219,7 @@ Shortens the string to the given length, if possible, by removing the given elem
 ## Arguments
 - Does not support empty argument list
 - Supports single argument list: same as "trimElement"
-- trimElement (required): (this.ElementClass) the element to be trimmed
+- trimElement (required): the element to be trimmed
 ## Return Value
 undefined
 
@@ -233,6 +228,6 @@ Shortens the string to the given length, if possible, by removing the given elem
 ## Arguments
 - Does not support empty argument list
 - Supports single argument list: same as "trimElement"
-- trimElement (required): (this.ElementClass) the element to be trimmed
+- trimElement (required): the element to be trimmed
 ## Return Value
 undefined
