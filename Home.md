@@ -8,7 +8,6 @@ This is intended to replace the Javascript built-in Array and form a basis for a
 ## Advantages over Javascript Built-ins
 * This API provides the class Sequence, which includes methods found in both Array and String.
 * Array allows "sparse arrays", which reduces code performance. class Sequence does not support this.
-* class Sequence requires the specification of the class of the elements. This provides guarantees about what members will be available.
 
 # Queue
 
